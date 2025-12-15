@@ -14,11 +14,9 @@ namespace Ciciovan_Bogdan_Ionut_Lab1.Controllers
             return "Salut, bune venit pe site-ul meu";
         }
 
-        public string AfisareData(string mesaj,int data)
+        public string AfisareData(string luna,int ziua)
         {
-            mesaj = "Este data de: ";
-            data = 15;
-            return mesaj + data + " Decembrie 2025";
+            return $"Este {ziua} {luna} 2025";
         }
     }
 }
