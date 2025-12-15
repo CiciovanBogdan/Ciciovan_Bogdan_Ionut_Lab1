@@ -28,4 +28,8 @@ app.MapControllerRoute(
     name: "Primul",
     pattern: "{controller=Primul}/{action=Index}/{id?}");
 
+app.MapControllerRoute(
+    name: "Student",
+    pattern: "{controller=Student}/{action=Info}/{id?}");
+
 app.Run();
